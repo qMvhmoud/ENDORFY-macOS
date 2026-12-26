@@ -1,0 +1,1508 @@
+[
+ {
+  "title": "changeKey.classify1",
+  "keys": [
+   {
+    "keyName": "Esc",
+    "name": "Esc",
+    "KeyCode": "20 00 29",
+    "width": "40",
+    "height": "40",
+    "top": "0",
+    "left": "0"
+   },
+   {
+    "keyName": "F1",
+    "name": "F1",
+    "KeyCode": "20 00 3A",
+    "width": "40",
+    "height": "40",
+    "top": "0",
+    "left": "96"
+   },
+   {
+    "keyName": "F2",
+    "name": "F2",
+    "KeyCode": "20 00 3B",
+    "width": "40",
+    "height": "40",
+    "top": "0",
+    "left": "144"
+   },
+   {
+    "keyName": "F3",
+    "name": "F3",
+    "KeyCode": "20 00 3C",
+    "width": "40",
+    "height": "40",
+    "top": "0",
+    "left": "192"
+   },
+   {
+    "keyName": "F4",
+    "name": "F4",
+    "KeyCode": "20 00 3D",
+    "width": "40",
+    "height": "40",
+    "top": "0",
+    "left": "240"
+   },
+   {
+    "keyName": "F5",
+    "name": "F5",
+    "KeyCode": "20 00 3E",
+    "width": "40",
+    "height": "40",
+    "top": "0",
+    "left": "310"
+   },
+   {
+    "keyName": "F6",
+    "name": "F6",
+    "KeyCode": "20 00 3F",
+    "width": "40",
+    "height": "40",
+    "top": "0",
+    "left": "358"
+   },
+   {
+    "keyName": "F7",
+    "name": "F7",
+    "KeyCode": "20 00 40",
+    "width": "40",
+    "height": "40",
+    "top": "0",
+    "left": "406"
+   },
+   {
+    "keyName": "F8",
+    "name": "F8",
+    "KeyCode": "20 00 41",
+    "width": "40",
+    "height": "40",
+    "top": "0",
+    "left": "456"
+   },
+   {
+    "keyName": "F9",
+    "name": "F9",
+    "KeyCode": "20 00 42",
+    "width": "40",
+    "height": "40",
+    "top": "0",
+    "left": "528"
+   },
+   {
+    "keyName": "F10",
+    "name": "F10",
+    "KeyCode": "20 00 43",
+    "width": "40",
+    "height": "40",
+    "top": "0",
+    "left": "576"
+   },
+   {
+    "keyName": "F11",
+    "name": "F11",
+    "KeyCode": "20 00 44",
+    "width": "40",
+    "height": "40",
+    "top": "0",
+    "left": "624"
+   },
+   {
+    "keyName": "F12",
+    "name": "F12",
+    "KeyCode": "20 00 45",
+    "width": "40",
+    "height": "40",
+    "top": "0",
+    "left": "672"
+   },
+   {
+    "keyName": "PRTSC",
+    "name": "Print——Screen",
+    "KeyCode": "20 00 46",
+    "width": "40",
+    "height": "40",
+    "top": "0",
+    "left": "760",
+    "tips": "PrintScreen"
+   },
+   {
+    "keyName": "LOCK",
+    "name": "Scroll——Lock",
+    "KeyCode": "20 00 47",
+    "width": "40",
+    "height": "40",
+    "top": "0",
+    "left": "808",
+    "tips": "ScrollLock"
+   },
+   {
+    "keyName": "PAUSE",
+    "name": "Pause",
+    "KeyCode": "20 00 48",
+    "width": "40",
+    "height": "40",
+    "top": "0",
+    "left": "856",
+    "tips": "Pause"
+   },
+   {
+    "keyName": "`~",
+    "name": "`~",
+    "KeyCode": "20 00 35",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "0"
+   },
+   {
+    "keyName": "1!",
+    "name": "1!",
+    "KeyCode": "20 00 1E",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "48"
+   },
+   {
+    "keyName": "2@",
+    "name": "2@",
+    "KeyCode": "20 00 1F",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "96"
+   },
+   {
+    "keyName": "3#",
+    "name": "3#",
+    "KeyCode": "20 00 20",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "144"
+   },
+   {
+    "keyName": "4$",
+    "name": "4$",
+    "KeyCode": "20 00 21",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "192"
+   },
+   {
+    "keyName": "5%",
+    "name": "5%",
+    "KeyCode": "20 00 22",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "240"
+   },
+   {
+    "keyName": "6^",
+    "name": "6^",
+    "KeyCode": "20 00 23",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "288"
+   },
+   {
+    "keyName": "7&",
+    "name": "7&",
+    "KeyCode": "20 00 24",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "336"
+   },
+   {
+    "keyName": "8*",
+    "name": "8*",
+    "KeyCode": "20 00 25",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "384"
+   },
+   {
+    "keyName": "9(",
+    "name": "9(",
+    "KeyCode": "20 00 26",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "432"
+   },
+   {
+    "keyName": "0)",
+    "name": "0)",
+    "KeyCode": "20 00 27",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "480"
+   },
+   {
+    "keyName": "-_",
+    "name": "-_",
+    "KeyCode": "20 00 2D",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "528"
+   },
+   {
+    "keyName": "=+",
+    "name": "=+",
+    "KeyCode": "20 00 2E",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "576"
+   },
+   {
+    "keyName": "Backspace",
+    "name": "Backs——pace",
+    "KeyCode": "20 00 2A",
+    "width": "88",
+    "height": "40",
+    "top": "48",
+    "left": "624",
+    "tips": "Backspace"
+   },
+   {
+    "keyName": "INS",
+    "name": "Insert",
+    "KeyCode": "20 00 49",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "760",
+    "tips": "Insert"
+   },
+   {
+    "keyName": "HOME",
+    "name": "Home",
+    "KeyCode": "20 00 4A",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "808",
+    "tips": "Home"
+   },
+   {
+    "keyName": "PGUP",
+    "name": "Page——Up",
+    "KeyCode": "20 00 4B",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "856",
+    "tips": "PageUp"
+   },
+   {
+    "keyName": "Num——Lock",
+    "name": "Num——Lock",
+    "KeyCode": "20 00 53",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "944",
+    "tips": "NumLock"
+   },
+   {
+    "keyName": "/",
+    "name": "Num /",
+    "KeyCode": "20 00 54",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "992",
+    "tips": "NumpadDivide"
+   },
+   {
+    "keyName": "*",
+    "name": "Num *",
+    "KeyCode": "20 00 55",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "1040",
+    "tips": "NumpadMultiply"
+   },
+   {
+    "keyName": "-",
+    "name": "Num -",
+    "KeyCode": "20 00 56",
+    "width": "40",
+    "height": "40",
+    "top": "48",
+    "left": "1088",
+    "tips": "NumpadSubtract"
+   },
+   {
+    "keyName": "Tab",
+    "name": "Tab",
+    "KeyCode": "20 00 2B",
+    "width": "68",
+    "height": "40",
+    "top": "96",
+    "left": "0"
+   },
+   {
+    "keyName": "Q",
+    "name": "Q",
+    "KeyCode": "20 00 14",
+    "width": "40",
+    "height": "40",
+    "top": "96",
+    "left": "76"
+   },
+   {
+    "keyName": "W",
+    "name": "W",
+    "KeyCode": "20 00 1A",
+    "width": "40",
+    "height": "40",
+    "top": "96",
+    "left": "124"
+   },
+   {
+    "keyName": "E",
+    "name": "E",
+    "KeyCode": "20 00 08",
+    "width": "40",
+    "height": "40",
+    "top": "96",
+    "left": "172"
+   },
+   {
+    "keyName": "R",
+    "name": "R",
+    "KeyCode": "20 00 15",
+    "width": "40",
+    "height": "40",
+    "top": "96",
+    "left": "220"
+   },
+   {
+    "keyName": "T",
+    "name": "T",
+    "KeyCode": "20 00 17",
+    "width": "40",
+    "height": "40",
+    "top": "96",
+    "left": "268"
+   },
+   {
+    "keyName": "Y",
+    "name": "Y",
+    "KeyCode": "20 00 1C",
+    "width": "40",
+    "height": "40",
+    "top": "96",
+    "left": "316"
+   },
+   {
+    "keyName": "U",
+    "name": "U",
+    "KeyCode": "20 00 18",
+    "width": "40",
+    "height": "40",
+    "top": "96",
+    "left": "364"
+   },
+   {
+    "keyName": "I",
+    "name": "I",
+    "KeyCode": "20 00 0C",
+    "width": "40",
+    "height": "40",
+    "top": "96",
+    "left": "412"
+   },
+   {
+    "keyName": "O",
+    "name": "O",
+    "KeyCode": "20 00 12",
+    "width": "40",
+    "height": "40",
+    "top": "96",
+    "left": "460"
+   },
+   {
+    "keyName": "P",
+    "name": "P",
+    "KeyCode": "20 00 13",
+    "width": "40",
+    "height": "40",
+    "top": "96",
+    "left": "508"
+   },
+   {
+    "keyName": "[{",
+    "name": "[{",
+    "KeyCode": "20 00 2F",
+    "width": "40",
+    "height": "40",
+    "top": "96",
+    "left": "556"
+   },
+   {
+    "keyName": "]}",
+    "name": "]}",
+    "KeyCode": "20 00 30",
+    "width": "40",
+    "height": "40",
+    "top": "96",
+    "left": "604"
+   },
+   {
+    "keyName": "\\|",
+    "name": "\\|",
+    "KeyCode": "20 00 31",
+    "width": "60",
+    "height": "40",
+    "top": "96",
+    "left": "652"
+   },
+   {
+    "keyName": "DEL",
+    "name": "Delete",
+    "KeyCode": "20 00 4C",
+    "width": "40",
+    "height": "40",
+    "top": "96",
+    "left": "760",
+    "tips": "Delete"
+   },
+   {
+    "keyName": "END",
+    "name": "End",
+    "KeyCode": "20 00 4D",
+    "width": "40",
+    "height": "40",
+    "top": "96",
+    "left": "808",
+    "tips": "End"
+   },
+   {
+    "keyName": "PGDN",
+    "name": "Page——Down",
+    "KeyCode": "20 00 4E",
+    "width": "40",
+    "height": "40",
+    "top": "96",
+    "left": "856",
+    "tips": "PageDown"
+   },
+   {
+    "keyName": "7",
+    "name": "Num 7",
+    "KeyCode": "20 00 5F",
+    "width": "40",
+    "height": "40",
+    "top": "96",
+    "left": "944",
+    "tips": "Numpad7"
+   },
+   {
+    "keyName": "8",
+    "name": "Num 8",
+    "KeyCode": "20 00 60",
+    "width": "40",
+    "height": "40",
+    "top": "96",
+    "left": "992",
+    "tips": "Numpad8"
+   },
+   {
+    "keyName": "9",
+    "name": "Num 9",
+    "KeyCode": "20 00 61",
+    "width": "40",
+    "height": "40",
+    "top": "96",
+    "left": "1040",
+    "tips": "Numpad9"
+   },
+   {
+    "keyName": "+",
+    "name": "Num +",
+    "KeyCode": "20 00 57",
+    "width": "40",
+    "height": "88",
+    "top": "96",
+    "left": "1088",
+    "tips": "NumpadAdd"
+   },
+   {
+    "keyName": "Caps Lock",
+    "name": "Caps——Lock",
+    "KeyCode": "20 00 39",
+    "width": "82",
+    "height": "40",
+    "top": "144",
+    "left": "0",
+    "tips": "CapsLock"
+   },
+   {
+    "keyName": "A",
+    "name": "A",
+    "KeyCode": "20 00 04",
+    "width": "40",
+    "height": "40",
+    "top": "144",
+    "left": "90"
+   },
+   {
+    "keyName": "S",
+    "name": "S",
+    "KeyCode": "20 00 16",
+    "width": "40",
+    "height": "40",
+    "top": "144",
+    "left": "138"
+   },
+   {
+    "keyName": "D",
+    "name": "D",
+    "KeyCode": "20 00 07",
+    "width": "40",
+    "height": "40",
+    "top": "144",
+    "left": "186"
+   },
+   {
+    "keyName": "F",
+    "name": "F",
+    "KeyCode": "20 00 09",
+    "width": "40",
+    "height": "40",
+    "top": "144",
+    "left": "234"
+   },
+   {
+    "keyName": "G",
+    "name": "G",
+    "KeyCode": "20 00 0A",
+    "width": "40",
+    "height": "40",
+    "top": "144",
+    "left": "282"
+   },
+   {
+    "keyName": "H",
+    "name": "H",
+    "KeyCode": "20 00 0B",
+    "width": "40",
+    "height": "40",
+    "top": "144",
+    "left": "330"
+   },
+   {
+    "keyName": "J",
+    "name": "J",
+    "KeyCode": "20 00 0D",
+    "width": "40",
+    "height": "40",
+    "top": "144",
+    "left": "378"
+   },
+   {
+    "keyName": "K",
+    "name": "K",
+    "KeyCode": "20 00 0E",
+    "width": "40",
+    "height": "40",
+    "top": "144",
+    "left": "426"
+   },
+   {
+    "keyName": "L",
+    "name": "L",
+    "KeyCode": "20 00 0F",
+    "width": "40",
+    "height": "40",
+    "top": "144",
+    "left": "474"
+   },
+   {
+    "keyName": ";:",
+    "name": ";:",
+    "KeyCode": "20 00 33",
+    "width": "40",
+    "height": "40",
+    "top": "144",
+    "left": "522"
+   },
+   {
+    "keyName": "'\"",
+    "name": "'\"",
+    "KeyCode": "20 00 34",
+    "width": "40",
+    "height": "40",
+    "top": "144",
+    "left": "570"
+   },
+   {
+    "keyName": "Enter",
+    "name": "Enter",
+    "KeyCode": "20 00 28",
+    "width": "93",
+    "height": "40",
+    "top": "144",
+    "left": "618"
+   },
+   {
+    "keyName": "4",
+    "name": "Num 4",
+    "KeyCode": "20 00 5C",
+    "width": "40",
+    "height": "40",
+    "top": "144",
+    "left": "944",
+    "tips": "Numpad4"
+   },
+   {
+    "keyName": "5",
+    "name": "Num 5",
+    "KeyCode": "20 00 5D",
+    "width": "40",
+    "height": "40",
+    "top": "144",
+    "left": "992",
+    "tips": "Numpad5"
+   },
+   {
+    "keyName": "6",
+    "name": "Num 6",
+    "KeyCode": "20 00 5E",
+    "width": "40",
+    "height": "40",
+    "top": "144",
+    "left": "1040",
+    "tips": "Numpad6"
+   },
+   {
+    "keyName": "L-Shift",
+    "name": "L-Shift",
+    "KeyCode": "20 02 00",
+    "width": "103",
+    "height": "40",
+    "top": "192",
+    "left": "0"
+   },
+   {
+    "keyName": "Z",
+    "name": "Z",
+    "KeyCode": "20 00 1D",
+    "width": "40",
+    "height": "40",
+    "top": "192",
+    "left": "111"
+   },
+   {
+    "keyName": "X",
+    "name": "X",
+    "KeyCode": "20 00 1B",
+    "width": "40",
+    "height": "40",
+    "top": "192",
+    "left": "159"
+   },
+   {
+    "keyName": "C",
+    "name": "C",
+    "KeyCode": "20 00 06",
+    "width": "40",
+    "height": "40",
+    "top": "192",
+    "left": "207"
+   },
+   {
+    "keyName": "V",
+    "name": "V",
+    "KeyCode": "20 00 19",
+    "width": "40",
+    "height": "40",
+    "top": "192",
+    "left": "255"
+   },
+   {
+    "keyName": "B",
+    "name": "B",
+    "KeyCode": "20 00 05",
+    "width": "40",
+    "height": "40",
+    "top": "192",
+    "left": "303"
+   },
+   {
+    "keyName": "N",
+    "name": "N",
+    "KeyCode": "20 00 11",
+    "width": "40",
+    "height": "40",
+    "top": "192",
+    "left": "351"
+   },
+   {
+    "keyName": "M",
+    "name": "M",
+    "KeyCode": "20 00 10",
+    "width": "40",
+    "height": "40",
+    "top": "192",
+    "left": "399"
+   },
+   {
+    "keyName": ",<",
+    "name": ",<",
+    "KeyCode": "20 00 36",
+    "width": "40",
+    "height": "40",
+    "top": "192",
+    "left": "447"
+   },
+   {
+    "keyName": ".>",
+    "name": ".>",
+    "KeyCode": "20 00 37",
+    "width": "40",
+    "height": "40",
+    "top": "192",
+    "left": "495"
+   },
+   {
+    "keyName": "/?",
+    "name": "/?",
+    "KeyCode": "20 00 38",
+    "width": "40",
+    "height": "40",
+    "top": "192",
+    "left": "543"
+   },
+   {
+    "keyName": "R-Shift",
+    "name": "R-Shift",
+    "KeyCode": "20 20 00",
+    "width": "118",
+    "height": "40",
+    "top": "192",
+    "left": "591"
+   },
+   {
+    "keyName": "↑",
+    "name": "↑",
+    "KeyCode": "20 00 52",
+    "width": "40",
+    "height": "40",
+    "top": "192",
+    "left": "808",
+    "tips": "ArrowUp"
+   },
+   {
+    "keyName": "1",
+    "name": "Num 1",
+    "KeyCode": "20 00 59",
+    "width": "40",
+    "height": "40",
+    "top": "192",
+    "left": "944",
+    "tips": "Numpad1"
+   },
+   {
+    "keyName": "2",
+    "name": "Num 2",
+    "KeyCode": "20 00 5A",
+    "width": "40",
+    "height": "40",
+    "top": "192",
+    "left": "992",
+    "tips": "Numpad2"
+   },
+   {
+    "keyName": "3",
+    "name": "Num 3",
+    "KeyCode": "20 00 5B",
+    "width": "40",
+    "height": "40",
+    "top": "192",
+    "left": "1040",
+    "tips": "Numpad3"
+   },
+   {
+    "keyName": "ENTER",
+    "name": "Num——Enter",
+    "KeyCode": "20 00 58",
+    "width": "40",
+    "height": "88",
+    "top": "192",
+    "left": "1088",
+    "tips": "NumpadEnter"
+   },
+   {
+    "keyName": "L-Ctrl",
+    "name": "L-Ctrl",
+    "KeyCode": "20 01 00",
+    "width": "60",
+    "height": "40",
+    "top": "240",
+    "left": "0"
+   },
+   {
+    "keyName": "Win",
+    "name": "Win",
+    "KeyCode": "20 08 00",
+    "width": "60",
+    "height": "40",
+    "top": "240",
+    "left": "68"
+   },
+   {
+    "keyName": "L-Alt",
+    "name": "L-Alt",
+    "KeyCode": "20 04 00",
+    "width": "60",
+    "height": "40",
+    "top": "240",
+    "left": "136"
+   },
+   {
+    "keyName": "Space",
+    "name": "Space",
+    "KeyCode": "20 00 2C",
+    "width": "275",
+    "height": "40",
+    "top": "240",
+    "left": "204"
+   },
+   {
+    "keyName": "R-Alt",
+    "name": "R-Alt",
+    "KeyCode": "20 40 00",
+    "width": "50",
+    "height": "40",
+    "top": "240",
+    "left": "487"
+   },
+   {
+    "keyName": "Fn",
+    "name": "Fn",
+    "KeyCode": "A0 01 00",
+    "width": "50",
+    "height": "40",
+    "top": "240",
+    "left": "545"
+   },
+   {
+    "keyName": "Menu",
+    "name": "Menu",
+    "KeyCode": "20 00 65",
+    "width": "50",
+    "height": "40",
+    "top": "240",
+    "left": "603"
+   },
+   {
+    "keyName": "R-Ctrl",
+    "name": "R-Ctrl",
+    "KeyCode": "20 10 00",
+    "width": "55",
+    "height": "40",
+    "top": "240",
+    "left": "656"
+   },
+   {
+    "keyName": "←",
+    "name": "←",
+    "KeyCode": "20 00 50",
+    "width": "40",
+    "height": "40",
+    "top": "240",
+    "left": "761",
+    "tips": "ArrowLeft"
+   },
+   {
+    "keyName": "↓",
+    "name": "↓",
+    "KeyCode": "20 00 51",
+    "width": "40",
+    "height": "40",
+    "top": "240",
+    "left": "808",
+    "tips": "ArrowDown"
+   },
+   {
+    "keyName": "→",
+    "name": "→",
+    "KeyCode": "20 00 4F",
+    "width": "40",
+    "height": "40",
+    "top": "240",
+    "left": "855",
+    "tips": "ArrowRight"
+   },
+   {
+    "keyName": "0",
+    "name": "Num 0",
+    "KeyCode": "20 00 62",
+    "width": "88",
+    "height": "40",
+    "top": "240",
+    "left": "944",
+    "tips": "Numpad0"
+   },
+   {
+    "keyName": ".",
+    "name": "Num——Del",
+    "KeyCode": "20 00 63",
+    "width": "40",
+    "height": "40",
+    "top": "240",
+    "left": "1040",
+    "tips": "NumpadDecimal"
+   }
+  ]
+ },
+ {
+  "title": "changeKey.classify4",
+  "keys": [
+   {
+    "keyName": "changeKey.keyArrayTips.reduce",
+    "name": "缩小",
+    "KeyCode": "20 01 2D",
+    "icon": "key-icons/20012D.webp",
+    "tips": "changeKey.keyArrayTips.reduce"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.zoomIn",
+    "name": "放大",
+    "KeyCode": "20 01 2E",
+    "icon": "key-icons/20012E.webp",
+    "tips": "changeKey.keyArrayTips.zoomIn"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.reset",
+    "name": "复位",
+    "KeyCode": "20 01 27",
+    "icon": "key-icons/200127.webp",
+    "tips": "changeKey.keyArrayTips.reset"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.recovery",
+    "name": "恢复",
+    "KeyCode": "20 01 1C",
+    "icon": "key-icons/20011C.webp",
+    "tips": "changeKey.keyArrayTips.recovery"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.undo",
+    "name": "撤销",
+    "KeyCode": "20 01 1D",
+    "icon": "key-icons/20011D.webp",
+    "tips": "changeKey.keyArrayTips.undo"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.selectAll",
+    "name": "全选",
+    "KeyCode": "20 01 04",
+    "icon": "key-icons/200104.webp",
+    "tips": "changeKey.keyArrayTips.selectAll"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.create",
+    "name": "新建",
+    "KeyCode": "20 01 11",
+    "icon": "key-icons/200111.webp",
+    "tips": "changeKey.keyArrayTips.create"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.copy",
+    "name": "复制",
+    "KeyCode": "20 01 06",
+    "icon": "key-icons/200106.webp",
+    "tips": "changeKey.keyArrayTips.copy"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.cut",
+    "name": "剪切",
+    "KeyCode": "20 01 1B",
+    "icon": "key-icons/20011B.webp",
+    "tips": "changeKey.keyArrayTips.cut"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.paste",
+    "name": "粘贴",
+    "KeyCode": "20 01 19",
+    "icon": "key-icons/200119.webp",
+    "tips": "changeKey.keyArrayTips.paste"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.save",
+    "name": "保存",
+    "KeyCode": "20 01 16",
+    "icon": "key-icons/200116.webp",
+    "tips": "changeKey.keyArrayTips.save"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.open",
+    "name": "打开",
+    "KeyCode": "20 01 12",
+    "icon": "key-icons/200112.webp",
+    "tips": "changeKey.keyArrayTips.open"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.newItem",
+    "name": "新建项",
+    "KeyCode": "20 01 17",
+    "icon": "key-icons/200117.webp",
+    "tips": "changeKey.keyArrayTips.newItem"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.closeItem",
+    "name": "关闭项",
+    "KeyCode": "20 01 1A",
+    "icon": "key-icons/20011A.webp",
+    "tips": "changeKey.keyArrayTips.closeItem"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.back",
+    "name": "后退(键盘)",
+    "KeyCode": "20 04 50",
+    "icon": "key-icons/200450.webp",
+    "tips": "changeKey.keyArrayTips.back"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.forward",
+    "name": "前进(键盘)",
+    "KeyCode": "20 04 4F",
+    "icon": "key-icons/20044F.webp",
+    "tips": "changeKey.keyArrayTips.forward"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.taskBar",
+    "name": "任务栏",
+    "KeyCode": "20 08 2B",
+    "icon": "key-icons/20082B.webp",
+    "tips": "changeKey.keyArrayTips.taskBar"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.openDescription",
+    "name": "打开叙述",
+    "KeyCode": "20 09 58",
+    "icon": "key-icons/200958.webp",
+    "tips": "changeKey.keyArrayTips.openDescription"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.loopTaskBarApp",
+    "name": "循环任务栏应用程序",
+    "KeyCode": "20 08 17",
+    "icon": "key-icons/200817.webp",
+    "tips": "changeKey.keyArrayTips.loopTaskBarApp"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.actionCenter",
+    "name": "行动中心",
+    "KeyCode": "20 08 04",
+    "icon": "key-icons/200804.webp",
+    "tips": "changeKey.keyArrayTips.actionCenter"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.fileExplorer",
+    "name": "文件资源管理器",
+    "KeyCode": "20 08 08",
+    "icon": "key-icons/200808.webp",
+    "tips": "changeKey.keyArrayTips.fileExplorer"
+   }
+  ]
+ },
+ {
+  "title": "changeKey.classify5",
+  "keys": [
+   {
+    "keyName": "changeKey.keyArrayTips.windowsSettingsCenter",
+    "name": "Windows设置中心",
+    "KeyCode": "20 08 0C",
+    "icon": "key-icons/20080C.webp",
+    "tips": "changeKey.keyArrayTips.windowsSettingsCenter"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.castToOtherDevice",
+    "name": "投屏到其他设备",
+    "KeyCode": "20 08 0E",
+    "icon": "key-icons/20080E.webp",
+    "tips": "changeKey.keyArrayTips.castToOtherDevice"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.jumpToTray",
+    "name": "跳转到托盘",
+    "KeyCode": "20 08 05",
+    "icon": "key-icons/200805.webp",
+    "tips": "changeKey.keyArrayTips.jumpToTray"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.startXboxGameBar",
+    "name": "启动xbox游戏栏",
+    "KeyCode": "20 08 0A",
+    "icon": "key-icons/20080A.webp",
+    "tips": "changeKey.keyArrayTips.startXboxGameBar"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.run",
+    "name": "运行",
+    "KeyCode": "20 08 15",
+    "icon": "key-icons/200815.webp",
+    "tips": "changeKey.keyArrayTips.run"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.search",
+    "name": "搜索",
+    "KeyCode": "20 08 16",
+    "icon": "key-icons/200816.webp",
+    "tips": "changeKey.keyArrayTips.search"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.displaySettings",
+    "name": "显示设置",
+    "KeyCode": "20 08 18",
+    "icon": "key-icons/200818.webp",
+    "tips": "changeKey.keyArrayTips.displaySettings"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.simpleMenu",
+    "name": "简易菜单",
+    "KeyCode": "20 08 1B",
+    "icon": "key-icons/20081B.webp",
+    "tips": "changeKey.keyArrayTips.simpleMenu"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.emojiBox",
+    "name": "表情框",
+    "KeyCode": "20 08 37",
+    "icon": "key-icons/200837.webp",
+    "tips": "changeKey.keyArrayTips.emojiBox"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.startMenu",
+    "name": "开始菜单",
+    "KeyCode": "20 01 29",
+    "icon": "key-icons/200129.webp",
+    "tips": "changeKey.keyArrayTips.startMenu"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.switchWindow",
+    "name": "转换窗口",
+    "KeyCode": "20 04 2B",
+    "icon": "key-icons/20042B.webp",
+    "tips": "changeKey.keyArrayTips.switchWindow"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.endApp",
+    "name": "结束应用",
+    "KeyCode": "20 04 3D",
+    "icon": "key-icons/20043D.webp",
+    "tips": "changeKey.keyArrayTips.endApp"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.switchToNextApp",
+    "name": "切换到下一个应用",
+    "KeyCode": "20 04 29",
+    "icon": "key-icons/200429.webp",
+    "tips": "changeKey.keyArrayTips.switchToNextApp"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.screenBrightnessUp",
+    "name": "屏幕亮度+",
+    "KeyCode": "30 6F 00",
+    "icon": "key-icons/306F00.webp",
+    "tips": "changeKey.keyArrayTips.screenBrightnessUp"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.screenBrightnessDown",
+    "name": "屏幕亮度-",
+    "KeyCode": "30 70 00",
+    "icon": "key-icons/307000.webp",
+    "tips": "changeKey.keyArrayTips.screenBrightnessDown"
+   }
+  ]
+ },
+ {
+  "title": "changeKey.classify6",
+  "keys": [
+   {
+    "keyName": "changeKey.keyArrayTips.mouseLeft",
+    "name": "鼠标左键",
+    "KeyCode": "10 01 00",
+    "icon": "key-icons/100100.webp",
+    "tips": "changeKey.keyArrayTips.mouseLeft"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.mouseRight",
+    "name": "鼠标右键",
+    "KeyCode": "10 02 00",
+    "icon": "key-icons/100200.webp",
+    "tips": "changeKey.keyArrayTips.mouseRight"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.mouseMiddle",
+    "name": "鼠标中键",
+    "KeyCode": "10 04 00",
+    "icon": "key-icons/100400.webp",
+    "tips": "changeKey.keyArrayTips.mouseMiddle"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.mouseForward",
+    "name": "鼠标前进",
+    "KeyCode": "10 10 00",
+    "icon": "key-icons/101000.webp",
+    "tips": "changeKey.keyArrayTips.mouseForward"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.mouseBackward",
+    "name": "鼠标后退",
+    "KeyCode": "10 08 00",
+    "icon": "key-icons/100800.webp",
+    "tips": "changeKey.keyArrayTips.mouseBackward"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.mouseWheelUp",
+    "name": "滚轮上",
+    "KeyCode": "12 00 01",
+    "icon": "key-icons/120001.webp",
+    "tips": "changeKey.keyArrayTips.mouseWheelUp"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.mouseWheelDown",
+    "name": "滚轮下",
+    "KeyCode": "12 00 FF",
+    "icon": "key-icons/1200FF.webp",
+    "tips": "changeKey.keyArrayTips.mouseWheelDown"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.playPause",
+    "name": "播放/暂停",
+    "KeyCode": "30 CD 00",
+    "icon": "key-icons/30CD00.webp",
+    "tips": "changeKey.keyArrayTips.playPause"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.mute",
+    "name": "静音",
+    "KeyCode": "30 E2 00",
+    "icon": "key-icons/30E200.webp",
+    "tips": "changeKey.keyArrayTips.mute"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.stopPlay",
+    "name": "停止播放",
+    "KeyCode": "30 B7 00",
+    "icon": "key-icons/30B700.webp",
+    "tips": "changeKey.keyArrayTips.stopPlay"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.previousTrack",
+    "name": "上一曲",
+    "KeyCode": "30 B6 00",
+    "icon": "key-icons/30B600.webp",
+    "tips": "changeKey.keyArrayTips.previousTrack"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.nextTrack",
+    "name": "下一曲",
+    "KeyCode": "30 B5 00",
+    "icon": "key-icons/30B500.webp",
+    "tips": "changeKey.keyArrayTips.nextTrack"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.volumeUp",
+    "name": "音量+",
+    "KeyCode": "30 E9 00",
+    "icon": "key-icons/30E900.webp",
+    "tips": "changeKey.keyArrayTips.volumeUp"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.volumeDown",
+    "name": "音量-",
+    "KeyCode": "30 EA 00",
+    "icon": "key-icons/30EA00.webp",
+    "tips": "changeKey.keyArrayTips.volumeDown"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.browserHomeIcon",
+    "name": "浏览器主页",
+    "KeyCode": "30 23 02",
+    "icon": "key-icons/302302.webp",
+    "tips": "changeKey.keyArrayTips.browserHomeIcon"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.calculator",
+    "name": "计算器",
+    "KeyCode": "30 92 01",
+    "icon": "key-icons/309201.webp",
+    "tips": "changeKey.keyArrayTips.calculator"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.email",
+    "name": "邮件",
+    "KeyCode": "30 8A 01",
+    "icon": "key-icons/308A01.webp",
+    "tips": "changeKey.keyArrayTips.email"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.computer",
+    "name": "我的电脑",
+    "KeyCode": "30 94 01",
+    "icon": "key-icons/309401.webp",
+    "tips": "changeKey.keyArrayTips.computer"
+   },
+   {
+    "keyName": "changeKey.keyArrayTips.bookmark",
+    "name": "收藏夹",
+    "KeyCode": "30 2A 02",
+    "icon": "key-icons/302A02.webp",
+    "tips": "changeKey.keyArrayTips.bookmark"
+   }
+  ]
+ },
+ {
+  "title": "changeKey.classify7",
+  "keys": [
+   {
+    "keyName": "M1",
+    "name": "宏 1",
+    "KeyCode": "MACRO_01",
+    "icon": "key-icons/MACRO_01.webp",
+    "isMacro": true,
+    "macroIndex": 0
+   },
+   {
+    "keyName": "M2",
+    "name": "宏 2",
+    "KeyCode": "MACRO_02",
+    "icon": "key-icons/MACRO_02.webp",
+    "isMacro": true,
+    "macroIndex": 1
+   },
+   {
+    "keyName": "M3",
+    "name": "宏 3",
+    "KeyCode": "MACRO_03",
+    "icon": "key-icons/MACRO_03.webp",
+    "isMacro": true,
+    "macroIndex": 2
+   },
+   {
+    "keyName": "M4",
+    "name": "宏 4",
+    "KeyCode": "MACRO_04",
+    "icon": "key-icons/MACRO_04.webp",
+    "isMacro": true,
+    "macroIndex": 3
+   },
+   {
+    "keyName": "M5",
+    "name": "宏 5",
+    "KeyCode": "MACRO_05",
+    "icon": "key-icons/MACRO_05.webp",
+    "isMacro": true,
+    "macroIndex": 4
+   },
+   {
+    "keyName": "M6",
+    "name": "宏 6",
+    "KeyCode": "MACRO_06",
+    "icon": "key-icons/MACRO_06.webp",
+    "isMacro": true,
+    "macroIndex": 5
+   },
+   {
+    "keyName": "M7",
+    "name": "宏 7",
+    "KeyCode": "MACRO_07",
+    "icon": "key-icons/MACRO_07.webp",
+    "isMacro": true,
+    "macroIndex": 6
+   },
+   {
+    "keyName": "M8",
+    "name": "宏 8",
+    "KeyCode": "MACRO_08",
+    "icon": "key-icons/MACRO_08.webp",
+    "isMacro": true,
+    "macroIndex": 7
+   },
+   {
+    "keyName": "M9",
+    "name": "宏 9",
+    "KeyCode": "MACRO_09",
+    "icon": "key-icons/MACRO_09.webp",
+    "isMacro": true,
+    "macroIndex": 8
+   },
+   {
+    "keyName": "M10",
+    "name": "宏 10",
+    "KeyCode": "MACRO_10",
+    "icon": "key-icons/MACRO_10.webp",
+    "isMacro": true,
+    "macroIndex": 9
+   },
+   {
+    "keyName": "M11",
+    "name": "宏 11",
+    "KeyCode": "MACRO_11",
+    "icon": "key-icons/MACRO_11.webp",
+    "isMacro": true,
+    "macroIndex": 10
+   },
+   {
+    "keyName": "M12",
+    "name": "宏 12",
+    "KeyCode": "MACRO_12",
+    "icon": "key-icons/MACRO_12.webp",
+    "isMacro": true,
+    "macroIndex": 11
+   },
+   {
+    "keyName": "M13",
+    "name": "宏 13",
+    "KeyCode": "MACRO_13",
+    "icon": "key-icons/MACRO_13.webp",
+    "isMacro": true,
+    "macroIndex": 12
+   },
+   {
+    "keyName": "M14",
+    "name": "宏 14",
+    "KeyCode": "MACRO_14",
+    "icon": "key-icons/MACRO_14.webp",
+    "isMacro": true,
+    "macroIndex": 13
+   },
+   {
+    "keyName": "M15",
+    "name": "宏 15",
+    "KeyCode": "MACRO_15",
+    "icon": "key-icons/MACRO_15.webp",
+    "isMacro": true,
+    "macroIndex": 14
+   },
+   {
+    "keyName": "M16",
+    "name": "宏 16",
+    "KeyCode": "MACRO_16",
+    "icon": "key-icons/MACRO_16.webp",
+    "isMacro": true,
+    "macroIndex": 15
+   }
+  ]
+ }
+]

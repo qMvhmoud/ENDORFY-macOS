@@ -1,0 +1,32 @@
+[
+ {
+  "button": 0,
+  "hidCode": "01",
+  "keyName": "Mouse-L",
+  "icon": "key-icons/Mouse-L.webp"
+ },
+ {
+  "button": 2,
+  "hidCode": "02",
+  "keyName": "Mouse-R",
+  "icon": "key-icons/Mouse-R.webp"
+ },
+ {
+  "button": 1,
+  "hidCode": "04",
+  "keyName": "Mouse-M",
+  "icon": "key-icons/Mouse-M.webp"
+ },
+ {
+  "button": 3,
+  "hidCode": "08",
+  "keyName": "Mouse-SL",
+  "icon": "key-icons/Mouse-SL.webp"
+ },
+ {
+  "button": 4,
+  "hidCode": "10",
+  "keyName": "Mouse-SR",
+  "icon": "key-icons/Mouse-SR.webp"
+ }
+]
