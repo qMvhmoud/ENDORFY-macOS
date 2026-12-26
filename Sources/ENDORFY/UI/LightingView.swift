@@ -267,7 +267,9 @@ struct ColorColumn: View {
             HStack {
                 Text(state.t("lighting.colorAdjustment")).font(.system(size: 13.3, weight: .semibold))
                 if showSwitch {
-                    Toggle("", isOn: Binding(get: { multicolorOn }, set: { onSwitch($0) }))
+                    // On = pick one colour (multicolour off). The web app's switch is the multicolour flag
+                    // itself, which reads as reversed next to the "Color Management" title.
+                    Toggle("", isOn: Binding(get: { !multicolorOn }, set: { onSwitch(!$0) }))
                         .toggleStyle(.switch).labelsHidden().controlSize(.mini).tint(p.accent)
                         .help(state.t("lighting.enableColor"))
                         .padding(.leading, 10)

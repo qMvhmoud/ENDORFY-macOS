@@ -81,6 +81,8 @@ wide content is capped at 1800 pt and centred. The smallest window is 1080×677.
 
   The Thock V2 Compact (PID 248) uses a different boot loader and isn't supported. Report-4
   configuration commands are still limited by `ThockProtocol.allowedCommands`.
+- The **Color Management** switch turns the colour picker on: on means one colour, off means multicolour.
+  In the web app it is the multicolour switch, so it looks reversed. The bytes sent are the same.
 - Every report is zero-padded to the length the device declares. The web app sends 31-byte packets to
   the 2.4 GHz receiver, which ignores them on macOS.
 - The Czech K90 variant (PID 212/213) uses the US layout drawing.
