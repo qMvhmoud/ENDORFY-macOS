@@ -3,6 +3,22 @@ import Combine
 import EndorfyCore
 import SwiftUI
 
+/// Puts the app's saved settings (theme, wallpaper, language, window frame) back when a development run
+/// quits, so scripted runs never change what the user chose.
+enum SettingsGuard {
+    nonisolated(unsafe) private static var saved: [String: Any]?
+
+    static func restoreOnExit() {
+        guard saved == nil, let id = Bundle.main.bundleIdentifier else { return }
+        saved = UserDefaults.standard.persistentDomain(forName: id) ?? [:]
+        atexit {
+            guard let id = Bundle.main.bundleIdentifier, let s = SettingsGuard.saved else { return }
+            UserDefaults.standard.setPersistentDomain(s, forName: id)
+            UserDefaults.standard.synchronize()
+        }
+    }
+}
+
 /// Development aid: with ENDORFY_SNAPSHOT_DIR set, walks through every screen and saves PNGs of the
 /// app's own window, then quits. ENDORFY_SNAPSHOT_LIVE=1 uses the first connected keyboard (reads only)
 /// instead of demo mode. Never active in normal use.
@@ -14,6 +30,7 @@ enum SnapshotDriver {
         let env = ProcessInfo.processInfo.environment
         guard !started, let dir = env["ENDORFY_SNAPSHOT_DIR"] else { return }
         started = true
+        SettingsGuard.restoreOnExit()
         let live = env["ENDORFY_SNAPSHOT_LIVE"] == "1"
         let out = URL(fileURLWithPath: dir, isDirectory: true)
         try? FileManager.default.createDirectory(at: out, withIntermediateDirectories: true)
@@ -46,6 +63,9 @@ enum SnapshotDriver {
                         for _ in 0..<20 where state.supportedKeyboards.isEmpty { await wait(0.25) }
                         if let kb = state.supportedKeyboards.first { await state.connect(kb) } else { NSLog("ENDORFY script: no keyboard") }
                     case "theme": state.themeMode = parts.count > 1 ? parts[1] : "light"
+                    case "wallpaperpage": state.route = .wallpaper
+                    case "wallpaper": state.wallpaperID = parts.count > 1 ? parts[1] : ""
+                    case "size" where args.count == 2: mainWindow?.setContentSize(NSSize(width: args[0], height: args[1]))
                     case "wait": await wait(args.first ?? 0.5)
                     case "click" where args.count == 2:
                         postMouse(.leftMouseDown, x: args[0], y: args[1])

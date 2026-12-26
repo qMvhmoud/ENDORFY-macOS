@@ -143,10 +143,16 @@ final class HIDKeyboard: Identifiable {
         }
     }
 
-    /// Sends one report-4 payload (without the report ID).
+    /// Declared length of output report 4, read once from the report descriptor (63 on the keyboard and
+    /// on the receiver). The configurator builds 31-byte packets for the receiver; macOS passes a short
+    /// report through as is, and the receiver ignores it, so every packet is zero-padded to this length.
+    private lazy var configReportLength: Int = outputReportLength(ThockProtocol.reportID) ?? 0
+
+    /// Sends one report-4 payload (without the report ID), zero-padded to the declared report length.
     func send(_ payload: [UInt8]) throws {
         try open()
         var report = [ThockProtocol.reportID] + payload
+        if payload.count < configReportLength { report += [UInt8](repeating: 0, count: configReportLength - payload.count) }
         let r = report.withUnsafeMutableBufferPointer { p in
             IOHIDDeviceSetReport(device, kIOHIDReportTypeOutput, CFIndex(ThockProtocol.reportID), p.baseAddress!, p.count)
         }

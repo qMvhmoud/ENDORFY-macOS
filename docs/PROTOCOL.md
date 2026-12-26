@@ -40,7 +40,10 @@ The reply is input report 4 in the same layout. It is accepted when it has at le
 data[2]==cmd (validator `Te`; the byte0/byte1/byte6 options its callers pass are never read, and the
 K90 sets data[6]=0xFF in its 0x26 and 0xB3 replies). Payload is data[7 ..< 7+data[3]].
 
-Chunk size: 56 bytes wired, 24 bytes through the 2.4 GHz receiver (its packets are 31 bytes).
+Chunk size: 56 bytes wired, 24 bytes through the 2.4 GHz receiver. The configurator builds 31-byte
+packets for the receiver, but the receiver's report descriptor declares 63 bytes. macOS passes a short
+report through unchanged, and the receiver ignores it: no reply ever comes. The port therefore pads every
+packet with zeros to the declared length (verified on the K90 receiver, 2026-12-26).
 For a table of `total` bytes on page `p`, chunk `i` has `off = i*chunk + p*total` and
 `len = min(chunk, total - i*chunk)`. 4 s timeout per chunk, about 2 ms between chunks.
 

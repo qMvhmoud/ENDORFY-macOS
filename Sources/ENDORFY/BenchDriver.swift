@@ -14,6 +14,7 @@ enum BenchDriver {
         guard env["ENDORFY_BENCH"] == "1" else { return false }
         guard !started else { return true }
         started = true
+        SettingsGuard.restoreOnExit()
         let hold = Double(env["ENDORFY_BENCH_HOLD"] ?? "") ?? 8
         Task { @MainActor in
             func wait(_ s: Double) async { try? await Task.sleep(nanoseconds: UInt64(s * 1_000_000_000)) }

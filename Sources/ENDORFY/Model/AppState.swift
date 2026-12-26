@@ -139,10 +139,14 @@ final class AppState: ObservableObject {
             return
         }
         let link = KeyboardLink(hid: kb, link: linkType)
-        if linkType == .dongle, let r = try? await link.fixed(.online), !(r.count > 8 && (r[7] == 0xFF || r[8] == 0xFF)) {
-            kb.close()
-            show(.warning, t("driver.deviceOffline"))
-            return
+        if linkType == .dongle {
+            // No answer counts as offline too: loading would only time out on every command.
+            let r = try? await link.fixed(.online)
+            guard let r, r.count > 8, r[7] == 0xFF || r[8] == 0xFF else {
+                kb.close()
+                show(.warning, t("driver.deviceOffline"))
+                return
+            }
         }
         let s = KeyboardSession(model: model, layout: layout, connection: linkType, link: link)
         session = s

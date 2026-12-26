@@ -76,6 +76,8 @@ wide content is capped at 1800 pt and centred. The smallest window is 1080×677.
 
   The Thock V2 Compact (PID 248) uses a different boot loader and isn't supported. Report-4
   configuration commands are still limited by `ThockProtocol.allowedCommands`.
+- Every report is zero-padded to the length the device declares. The web app sends 31-byte packets to
+  the 2.4 GHz receiver, which ignores them on macOS.
 - The Czech K90 variant (PID 212/213) uses the US layout drawing.
 - Local configs live in `~/Library/Application Support/ENDORFY/`, not in browser IndexedDB.
 
@@ -97,8 +99,9 @@ with `ENDORFY_SNAPSHOT_DIR=/path`, and the app quits when done:
 - `ENDORFY_SNAPSHOT_LIVE=1 ENDORFY_TEST_BRIGHTNESS=1`: hardware write check. It sets brightness one
   step lower and reads it back, then writes the original 64-byte functional area back and verifies it.
 - `ENDORFY_SNAPSHOT_SCRIPT="demo; settings; click 459 358; wait 1; shoot name"`: drives the UI step by step.
-  - Commands: `demo`, `connect`, `page <name>`, `settings`, `theme <light|dark|auto>`, `wait <s>`,
-    `click x y`, `key <keyCode>`, `tapkey <name>`, `shoot <name>`.
+  - Commands: `demo`, `connect`, `page <name>`, `settings`, `wallpaperpage`, `theme <light|dark|auto>`,
+    `wallpaper <id>`, `size <w> <h>`, `wait <s>`, `click x y`, `key <keyCode>`, `tapkey <name>`, `shoot <name>`.
+  - Theme, wallpaper and window settings changed during a run are put back when it quits.
   - Coordinates are window points measured from the top left.
   - A scripted session never writes firmware to a keyboard unless dry run is on.
 - `ENDORFY_FIRMWARE_DRYRUN=/path/out.txt`: runs a firmware update for real (download, checks, UI) but
@@ -107,7 +110,18 @@ with `ENDORFY_SNAPSHOT_DIR=/path`, and the app quits when done:
 - `swift test` with `ENDORFY_FW_KEYBOARD` / `ENDORFY_FW_RECEIVER` pointing at downloaded firmware files also
   compares the full packet streams with the web app's.
 
-Verified on a K90 over cable (2026-12-25): every table loads, and the brightness write and restore
-both read back correctly. On 2026-12-26 a dry run of the firmware update on the same keyboard
-downloaded and checked the official V1.1.6 file. All 7,815 packets matched the web app's output. No
-firmware has been written to a keyboard yet.
+Verified on a K90:
+- **Over cable (2026-12-25):** every table loads, and the brightness write and restore both read back
+  correctly.
+- **Through the 2.4 GHz receiver (2026-12-26):** every table, the battery level and the receiver
+  version load.
+- **Firmware dry run (2026-12-26):** the update downloaded and checked the official V1.1.6 file, and all
+  7,815 packets matched the web app's output.
+
+No firmware has been written to a keyboard yet.
+
+## License
+
+The source code is released under the [MIT License](LICENSE). The ENDORFY name, keyboard images,
+layouts, wallpapers and translations in `Sources/ENDORFY/Resources` come from ENDORFY's web configurator.
+They belong to ENDORFY and are not covered by this license.

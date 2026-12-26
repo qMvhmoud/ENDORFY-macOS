@@ -49,7 +49,6 @@ struct RootView: View {
         let dark = (state.colorScheme ?? systemScheme) == .dark
         let palette = Palette.make(dark: dark, baseHex: state.baseColorHex)
         ZStack {
-            background(palette)
             DesignCanvas {
                 ZStack {
                     VStack(spacing: 0) {
@@ -78,6 +77,7 @@ struct RootView: View {
                 }
             }
         }
+        .background { background(palette) }
         .environment(\.palette, palette)
         .preferredColorScheme(state.colorScheme)
         .foregroundStyle(palette.text)
@@ -96,9 +96,15 @@ struct RootView: View {
 
     @ViewBuilder func background(_ p: Palette) -> some View {
         if let wp = Wallpaper.all.first(where: { $0.id == state.wallpaperID }), let img = Res.fullSizeImage(wp.file) {
-            Image(nsImage: img).resizable().aspectRatio(contentMode: .fill)
-                .blur(radius: state.wallpaperBlur / 5)
-                .brightness((state.wallpaperBrightness - 100) / 200)
+            // Scaled to fill, the image is larger than the window in one direction. It is drawn in an
+            // overlay of a view that takes exactly the window's size, so it never widens the pages.
+            Color.clear
+                .overlay {
+                    Image(nsImage: img).resizable().aspectRatio(contentMode: .fill)
+                        .blur(radius: state.wallpaperBlur / 5, opaque: true)
+                        .brightness((state.wallpaperBrightness - 100) / 200)
+                }
+                .clipped()
                 .ignoresSafeArea()
         } else {
             p.background.ignoresSafeArea()
