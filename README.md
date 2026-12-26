@@ -19,6 +19,11 @@ checked against a Thock V2 75% Wireless (K90).
    **Input Monitoring**: allow ENDORFY in **System Settings → Privacy & Security → Input Monitoring**,
    then reopen the app.
 
+If the app keeps asking for Input Monitoring while ENDORFY is already switched on (this happens after
+installing a new version), select ENDORFY in that list, remove it with **−**, then reopen the app and
+allow it again. The app isn't signed with an Apple developer certificate, so macOS treats each version
+as a new app.
+
 Requires macOS 14 or later, on Apple Silicon or Intel. Bluetooth is not supported, the same as the original.
 
 **Firmware updates** (Settings → Firmware Tools) download ENDORFY's official firmware and send it the same
